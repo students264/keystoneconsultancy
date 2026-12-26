@@ -3,7 +3,9 @@ import Image from "next/image";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Digital Services — Keystone Consultancy",
+  title: "Web Development Services in Kolkata | Keystone Consultancy",
+  description:
+    "Explore web development services in Kolkata, including business, custom, WordPress and ecommerce website development from Keystone Consultancy.",
 };
 
 const serviceCards = [
@@ -12,12 +14,14 @@ const serviceCards = [
     mark: "WEB",
     title: "Website Development & Maintenance",
     description:
-      "Professional website development services focused on speed, security, performance, and user experience. We build scalable, SEO-friendly websites that strengthen your online presence, attract customers, and support long-term business growth.",
+      "Business website development gives your company, services and contact details one reliable place. We plan clear, useful websites around what your customers need to understand and do.",
     items: [
-      "Corporate Website Development",
-      "E-commerce Website Development",
-      "Custom CRM & ERP Development",
-      "Website Maintenance & Support",
+      "Business Website Development",
+      "Custom Website Development",
+      "WordPress Website Development",
+      "Ecommerce Website Development",
+      "Responsive Website Design",
+      "Website Redesign and Maintenance",
     ],
   },
   {
@@ -65,7 +69,7 @@ export default function ServicesPage() {
       <header className="site-header">
         <div className="header-inner">
           <Link className="brand" href="/" aria-label="Keystone Consultancy home">
-            <Image src="/keystone-logo.jpeg" alt="Keystone Consultancy" width={1024} height={768} className="brand-logo" />
+            <Image src="/keystone-logo.jpeg" alt="Keystone Consultancy logo" width={1024} height={768} className="brand-logo" />
           </Link>
           <nav className="desktop-nav" aria-label="Primary navigation">
             <Link href="/">Home</Link>
@@ -92,7 +96,7 @@ export default function ServicesPage() {
       <main>
         <section className="about-hero services-page-hero">
           <div className="content-width about-hero-inner services-hero-inner">
-            <h1>Complete digital solutions. Built around your goals.</h1>
+            <h1>Web development services in Kolkata, built around your goals.</h1>
             <p className="about-hero-description">
               Strategy, design, engineering, and growth working together to create dependable digital experiences,{" "}
               <strong>scalable web solutions, and result-driven business growth.</strong>
@@ -105,7 +109,11 @@ export default function ServicesPage() {
           <div className="content-width">
             <div className="section-heading services-directory-heading">
               <p className="section-kicker">WHAT WE DO</p>
-              <h2>One partner across your digital journey.</h2>
+              <h2>Web Development Services in Kolkata</h2>
+              <p>
+                Website development, app development, custom software and digital
+                marketing services shaped around your business goals.
+              </p>
             </div>
             <div className="services-directory-grid">
               {serviceCards.map((service) => (
@@ -120,6 +128,14 @@ export default function ServicesPage() {
                   <ul>
                     {service.items.map((item) => <li key={item}>{item}</li>)}
                   </ul>
+                  {service.slug === "website-development" && (
+                    <div className="website-service-links">
+                      <Link href="/business-websitedevelopment">Business website development</Link>
+                      <Link href="/custom-websitedevelopment">Custom website development</Link>
+                      <Link href="/ecommerce-websitedevelopment">Ecommerce website development</Link>
+                      <Link href="/responsive-websitedesign">Responsive website design</Link>
+                    </div>
+                  )}
                   <Link href={`/services/${service.slug}`}>
                     Explore service <ArrowIcon />
                   </Link>
@@ -150,7 +166,7 @@ export default function ServicesPage() {
           </div>
           <div className="footer-column">
             <h2>Company</h2>
-            <Link href="/about">About Keystone</Link><Link href="/#faq">Frequently asked questions</Link><Link href="/contact">Contact &amp; consultation</Link><Link href="/blog">Blog</Link>
+            <Link href="/about">About Keystone</Link><Link href="/#faq">Frequently asked questions</Link><Link href="/pricing">Website pricing</Link><Link href="/contact">Contact &amp; consultation</Link><Link href="/blog">Blog</Link>
           </div>
           <div className="footer-column">
             <h2>Short Services</h2>

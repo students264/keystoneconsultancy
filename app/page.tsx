@@ -8,55 +8,30 @@ const services = [
   {
     slug: "website-development",
     mark: "WEB",
-    title: "Website Development & Maintenance",
-    bullets: [
-      "Business & corporate websites",
-      "E-commerce stores",
-      "Custom CRM & ERP systems",
-      "Admin panels & dashboards",
-      "Booking & management platforms",
-      "API integrations",
-      "Security, updates & optimization",
-    ],
+    title: "Web Development",
+    description:
+      "Business, custom, WordPress and ecommerce websites, designed to help customers understand your offer and get in touch.",
   },
   {
     slug: "app-development",
     mark: "APP",
     title: "App Development",
-    bullets: [
-      "Android & iOS apps",
-      "Cross-platform mobile apps",
-      "Business & enterprise apps",
-      "E-commerce & shopping apps",
-      "API & third-party integrations",
-      "Maintenance, updates & support",
-    ],
+    description:
+      "Mobile app planning and development for useful customer experiences and practical business workflows.",
   },
   {
     slug: "custom-software",
     mark: "SYS",
     title: "Custom Software Development",
-    bullets: [
-      "Tailor-made business software",
-      "CRM, ERP & enterprise applications",
-      "Workflow & process automation",
-      "System & third-party integrations",
-      "Custom dashboards & management tools",
-      "Scalable maintenance & support",
-    ],
+    description:
+      "Tailored platforms, workflow automation and integrations to simplify operations and connect business systems.",
   },
   {
     slug: "digital-marketing",
     mark: "GROW",
     title: "Digital Marketing",
-    bullets: [
-      "Search engine optimization (SEO)",
-      "Search engine marketing (SEM)",
-      "Social media marketing (SMM)",
-      "Meta Ads: Facebook & Instagram",
-      "Content marketing",
-      "Website traffic & lead generation",
-    ],
+    description:
+      "SEO, paid campaigns and content strategies that support qualified visibility, enquiries and measurable growth.",
   },
 ];
 const technology = {
@@ -112,29 +87,44 @@ const roadmap = [
 
 const faqs = [
   {
-    question: "What digital services does Keystone Consultancy offer in Kolkata?",
+    question: "What does a website development company in Kolkata do?",
     answer:
-      "Keystone Consultancy provides website development, mobile app development, custom software development, and digital marketing services in Kolkata. We help businesses build their online presence and grow through reliable digital solutions.",
+      "A website development company plans, designs, builds, tests, and launches websites for businesses. It may also redesign or maintain existing sites. Keystone Consultancy works on business, custom, WordPress, and ecommerce websites, with each project’s scope shaped around the business goals and what its customers need to do.",
   },
   {
-    question: "How much does website development cost in Kolkata?",
+    question: "What is affordable website development pricing?",
     answer:
-      "Every business has different needs, and so does every website. We offer flexible, budget-friendly pricing based on the features and functionality you need. Whether you're starting small or building something advanced, we'll help you find the right solution within your budget, without compromising on quality. Contact us for a free consultation and a personalized quote.",
+      "Affordable website development pricing depends on the project scope rather than one fixed amount. The number of pages, design requirements, content, features, ecommerce functions, and integrations can all affect a quote. Share your requirements and priorities, and we can discuss a practical scope before preparing a project quote.",
   },
   {
-    question: "Do you develop custom websites, e-commerce stores, and business applications?",
+    question: "How long does it take to build a website?",
     answer:
-      "Yes! We develop business websites, e-commerce stores, CRM systems, ERP solutions, admin panels, booking systems, and custom web applications based on your business needs.",
+      "A website’s delivery time depends on its scope and on when content and feedback are ready. A small informational site usually needs less work than a custom platform or online store. We agree on the project plan and expected timeline after discussing required pages, functionality, and responsibilities.",
+  },
+  {
+    question: "Do you build WordPress websites?",
+    answer:
+      "Yes, we build WordPress websites for businesses that want to publish or update site content through a content management system. The project can include the pages and functionality agreed in the scope. We can discuss how you expect to manage content before choosing the right setup.",
+  },
+  {
+    question: "Can you build an ecommerce website?",
+    answer:
+      "Yes, we can build an ecommerce website for businesses that want to sell products online. Depending on the agreed scope, it can include product pages, categories, a shopping cart, checkout, payment integration, and order management. We discuss your catalogue and sales process before deciding which features the store needs.",
+  },
+  {
+    question: "Will my website work on mobile phones?",
+    answer:
+      "Yes, a responsive website adjusts its layout for phones, tablets, and computers. We test pages across screen sizes so visitors can read content and use navigation on mobile devices as well as desktops. The exact design approach depends on the site's content and functionality.",
   },
   {
     question: "Do you provide SEO and digital marketing services?",
     answer:
-      "Yes. We offer Search Engine Optimization (SEO), Search Engine Marketing (SEM), Social Media Marketing (SMM), Meta Ads, content marketing, and website traffic and lead generation services.",
+      "Yes, our digital marketing services can include SEO, search engine marketing, social media marketing, Meta Ads, content marketing, and lead generation. The channels selected depend on your business goals and audience. We can discuss which services fit your needs; no service can guarantee a particular search ranking or number of leads.",
   },
   {
     question: "Do you provide website maintenance and technical support after launch?",
     answer:
-      "Yes. We provide ongoing website maintenance, security updates, bug fixing, performance optimization, backups, and technical support to keep your website running smoothly.",
+      "Yes, post-launch website maintenance can include security updates, bug fixes, performance improvements, backups, and technical support. The maintenance scope depends on the site and support arrangement. We discuss what needs ongoing attention so you know what is included and how to request help after launch.",
   },
 ];
 
@@ -157,8 +147,7 @@ function KeystoneGraphic() {
     <svg
       className="keystone-graphic"
       viewBox="0 0 440 380"
-      role="img"
-      aria-label="Keystone architecture motif with connected digital network nodes"
+      aria-hidden="true"
     >
       <defs>
         <linearGradient id="stone-gradient" x1="0" y1="0" x2="1" y2="1">
@@ -226,7 +215,7 @@ export default function Home() {
           <Link className="brand" href="/" aria-label="Keystone Consultancy home">
             <Image
               src="/keystone-logo.jpeg"
-              alt="Keystone Consultancy — A foundation for growth"
+              alt="Keystone Consultancy logo"
               width={1024}
               height={768}
               className="brand-logo"
@@ -291,21 +280,23 @@ export default function Home() {
           <div className="content-width hero-layout">
             <div className="hero-copy">
               <h1>
-                Building Digital Experiences That Drive Business Growth.
+                Website Development Company in Kolkata
+                <br />
+                for Growing Businesses
               </h1>
               <p className="hero-description">
-                Keystone Consultancy combines technology, creativity and
-                strategic thinking to help businesses build powerful digital
-                experiences, automate operations and accelerate sustainable
-                growth.
+                Keystone Consultancy is a website development company in Kolkata
+                that plans, designs and builds websites around what your customers
+                need to do: understand your offer, trust your business and get in
+                touch.
               </p>
               <div className="hero-actions">
-                <a className="button button-primary" href="#contact">
-                  Start your project <ArrowIcon />
-                </a>
-                <a className="button button-dark" href="#services">
-                  Explore our services
-                </a>
+                <Link className="button button-primary" href="/contact">
+                  Get a Free Consultation <ArrowIcon />
+                </Link>
+                <Link className="button button-dark" href="/services">
+                  Explore Our Services
+                </Link>
               </div>
             </div>
             <div className="hero-art">
@@ -318,17 +309,22 @@ export default function Home() {
         <section className="intro-section content-width" id="introduction">
           <div className="intro-heading">
             <p className="section-kicker">ABOUT US</p>
-            <h2>Rooted in Kolkata. Building Digital Futures.</h2>
+            <h2>Website designing company in Kolkata for local businesses</h2>
           </div>
           <div className="intro-content">
             <p>
-              At Keystone Consultancy, we turn business ideas into practical
-              digital solutions. From designing modern websites and mobile
-              applications to developing custom business software and creating
-              effective digital marketing strategies, we help businesses
-              establish their digital presence, connect with more customers,
-              and grow with confidence. Proudly based in Kolkata, serving
-              businesses everywhere.
+              Keystone Consultancy helps startups, local businesses and established
+              firms turn an idea or an outdated site into a clear, working website.
+            </p>
+            <p>
+              We start with your business, not a template. Who are your customers?
+              What do they ask before buying? What should they do on your site?
+              The answers shape the pages, the design and the features.
+            </p>
+            <p>
+              Whether you serve one neighbourhood or sell across India, your
+              website should explain what you do in seconds and make the next step
+              easy.
             </p>
             <div className="fact-grid">
               <div className="fact-card">
@@ -351,11 +347,10 @@ export default function Home() {
           <div className="content-width">
             <div className="section-heading">
               <div>
-                <h2>Complete Digital Solutions. One Trusted Partner.</h2>
+                <h2>Digital services in Kolkata for growing businesses</h2>
                 <p className="services-overview-copy">
-                  From website and app development to software solutions and
-                  digital marketing, we deliver everything your business needs
-                  to establish, grow, and succeed online.
+                  Choose the support that fits your business, from website and app
+                  development to custom software and digital marketing.
                 </p>
               </div>
             </div>
@@ -368,11 +363,7 @@ export default function Home() {
                     </span>
                   </div>
                   <h3>{service.title}</h3>
-                  <ul>
-                    {service.bullets.map((bullet) => (
-                      <li key={bullet}>{bullet}</li>
-                    ))}
-                  </ul>
+                  <p className="service-overview-description">{service.description}</p>
                   <Link href={`/services/${service.slug}`}>
                     Explore service <ArrowIcon />
                   </Link>
@@ -386,37 +377,36 @@ export default function Home() {
           <div className="content-width">
             <div className="section-heading">
               <p className="section-kicker">WHY CHOOSE US</p>
-              <h2>Built on Trust. Driven by Innovation. Focused on Your Growth.</h2>
+              <h2>Why choose Keystone Consultancy?</h2>
               <p className="why-intro">
-                We combine technical expertise, creative thinking, and a
-                commitment to quality to deliver reliable digital solutions
-                that help businesses grow and succeed.
+                Clear, customer-focused websites with practical scope, responsive
+                design and support built around your business goals.
               </p>
             </div>
             <div className="why-grid">
               <article className="why-card">
-                <h3>SEO &amp; AI-Search Friendly</h3>
-                <p>
-                  We build websites with clean code, proper structure, and clear
-                  content to help search engines and AI tools understand your
-                  website and make it easier for people to find you online.
-                </p>
+                <h3>Built around your goals</h3>
+                <p>Every page has a purpose, from explaining a service to collecting an enquiry.</p>
               </article>
               <article className="why-card">
-                <h3>Fast &amp; User-Friendly Websites</h3>
-                <p>
-                  We create fast, mobile-friendly websites that are easy to use,
-                  accessible to everyone, and provide a smooth experience
-                  across all devices.
-                </p>
+                <h3>Easy to use</h3>
+                <p>Clear menus and simple forms help visitors find answers quickly.</p>
               </article>
               <article className="why-card">
-                <h3>Transparent &amp; Reliable Service</h3>
-                <p>
-                  We keep you informed at every step, work closely with you,
-                  and deliver practical solutions with clear communication,
-                  honest commitments, and no hidden surprises.
-                </p>
+                <h3>Mobile-ready</h3>
+                <p>Layouts are designed for small screens as well as large ones.</p>
+              </article>
+              <article className="why-card">
+                <h3>Performance-conscious</h3>
+                <p>Compressed images and lean code help pages load faster.</p>
+              </article>
+              <article className="why-card">
+                <h3>SEO-friendly</h3>
+                <p>Clean headings, descriptive titles, readable URLs and crawlable pages give search engines a sound base.</p>
+              </article>
+              <article className="why-card">
+                <h3>Clear scope</h3>
+                <p>You know what is included before development begins.</p>
               </article>
             </div>
           </div>
@@ -464,7 +454,7 @@ export default function Home() {
           <div className="content-width">
             <div className="section-heading section-heading-dark">
               <p className="section-kicker">OUR DEVELOPMENT PROCESS</p>
-              <h2>Our Website, App &amp; Software Development Process.</h2>
+              <h2>Our website development process</h2>
               <p className="roadmap-intro">
                 From initial planning and creative design to development,
                 testing, and launch, we follow a clear step-by-step process to
@@ -494,27 +484,159 @@ export default function Home() {
 
         <section className="client-section">
           <div className="content-width">
-            <div className="section-heading">
-              <p className="section-kicker">OUR CLIENTS</p>
-              <h2>A digital partner for every stage of growth.</h2>
-              <p className="client-intro">
-                We work with teams to turn business goals into useful digital
-                experiences, systems and growth strategies.
-              </p>
+            <div className="client-heading">
+              <div className="client-heading-copy">
+                <p className="client-eyebrow">
+                  <svg aria-hidden="true" viewBox="0 0 20 20" fill="none">
+                    <path d="M7.2 9.2a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM2.5 15.8v-1.2A3.6 3.6 0 0 1 6.1 11h2.2a3.6 3.6 0 0 1 3.6 3.6v1.2M13.5 9.1a2.5 2.5 0 1 0 0-5M14.8 10.8h.7a3.2 3.2 0 0 1 3.2 3.2v1" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
+                  </svg>
+                  Our Expertise
+                </p>
+                <h2>Who we help</h2>
+                <p className="client-intro">
+                  Practical websites for businesses at every stage, built around
+                  the people they serve and the way they work.
+                </p>
+              </div>
             </div>
             <div className="client-grid">
               <article className="client-card">
-                <h3>Startups &amp; new ventures</h3>
-                <p>Build a clear digital presence and bring a new idea to market.</p>
+                <span className="client-icon" aria-hidden="true">🚀</span>
+                <div className="client-card-copy">
+                  <h3>Startups</h3>
+                  <p>Launch a focused site that explains a new idea and can grow with it.</p>
+                </div>
+                <span className="client-arrow" aria-hidden="true">→</span>
               </article>
               <article className="client-card">
-                <h3>Growing businesses</h3>
-                <p>Reach new audiences and improve day-to-day operations.</p>
+                <span className="client-icon" aria-hidden="true">▦</span>
+                <div className="client-card-copy">
+                  <h3>Small businesses</h3>
+                  <p>Show services, answer common questions and receive enquiries.</p>
+                </div>
+                <span className="client-arrow" aria-hidden="true">→</span>
               </article>
               <article className="client-card">
-                <h3>Established organizations</h3>
-                <p>Modernize platforms and workflows with scalable technology.</p>
+                <span className="client-icon" aria-hidden="true">●</span>
+                <div className="client-card-copy">
+                  <h3>Local businesses</h3>
+                  <p>Help nearby customers check what you offer and how to reach you.</p>
+                </div>
+                <span className="client-arrow" aria-hidden="true">→</span>
               </article>
+              <article className="client-card">
+                <span className="client-icon" aria-hidden="true">▣</span>
+                <div className="client-card-copy">
+                  <h3>Professionals</h3>
+                  <p>Present your expertise, services and appointment options clearly.</p>
+                </div>
+                <span className="client-arrow" aria-hidden="true">→</span>
+              </article>
+              <article className="client-card">
+                <span className="client-icon" aria-hidden="true">▥</span>
+                <div className="client-card-copy">
+                  <h3>Growing enterprises</h3>
+                  <p>Organise more services, content and integrations without confusing visitors.</p>
+                </div>
+                <span className="client-arrow" aria-hidden="true">→</span>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section className="website-value-section">
+          <div className="content-width">
+            <div className="website-value-heading">
+              <div>
+                <p className="section-kicker">YOUR BUSINESS ONLINE</p>
+                <h2>Why does your business need a professional website?</h2>
+              </div>
+              <p>
+                A professional website gives customers a dependable place to
+                check your business before they contact you.
+              </p>
+            </div>
+            <ul className="website-value-list">
+              <li>
+                <span className="website-value-number">01</span>
+                <div>
+                  <h3>Credibility</h3>
+                  <p>Clear information and a consistent design help people judge whether you are a serious option.</p>
+                </div>
+              </li>
+              <li>
+                <span className="website-value-number">02</span>
+                <div>
+                  <h3>Online visibility</h3>
+                  <p>Well-structured pages can appear for searches related to your services.</p>
+                </div>
+              </li>
+              <li>
+                <span className="website-value-number">03</span>
+                <div>
+                  <h3>Lead generation</h3>
+                  <p>Forms, call buttons and enquiry links give interested visitors a direct next step.</p>
+                </div>
+              </li>
+              <li>
+                <span className="website-value-number">04</span>
+                <div>
+                  <h3>Business growth</h3>
+                  <p>You can add services, products and content as your business expands.</p>
+                </div>
+              </li>
+            </ul>
+            <p className="website-value-note">
+              Social media helps people discover you. Your website is the space
+              whose content and layout you control.
+            </p>
+          </div>
+        </section>
+
+        <section className="choosing-section section-band">
+          <div className="content-width">
+            <article className="choosing-panel">
+              <div className="choosing-panel-heading">
+                <p className="section-kicker">MAKE AN INFORMED CHOICE</p>
+                <h2>Choosing a website development company in Kolkata</h2>
+              </div>
+              <div className="choosing-copy">
+              <p>
+                If you are comparing professional web designers in Kolkata, ask
+                what is included, who can edit the site and what happens after
+                launch. Clear scope and practical support matter as much as the
+                initial design.
+              </p>
+              <p>
+                SEO-friendly website development gives your site a sound base
+                for search, but it cannot guarantee rankings. Results also
+                depend on content, competition and ongoing work.
+              </p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section className="faq-section" id="faq">
+          <div className="content-width faq-content">
+            <div className="section-heading">
+              <p className="section-kicker">FREQUENTLY ASKED QUESTIONS</p>
+              <h2>Frequently asked questions</h2>
+              <p className="faq-intro">
+                Answers to common questions about planning, building and
+                maintaining your business website.
+              </p>
+            </div>
+            <div className="faq-list">
+              {faqs.map((faq, index) => (
+                <details key={faq.question} open={index === 0}>
+                  <summary>
+                    <h3 className="faq-question">{faq.question}</h3>
+                    <span className="faq-toggle" aria-hidden="true">+</span>
+                  </summary>
+                  <p>{faq.answer}</p>
+                </details>
+              ))}
             </div>
           </div>
         </section>
@@ -523,44 +645,19 @@ export default function Home() {
           <div className="content-width consultation-inner">
             <div>
               <p className="section-kicker">FREE CONSULTATION</p>
-              <h2>Let&apos;s Bring Your Digital Ideas to Life.</h2>
+              <h2>Tell us what your website needs to do</h2>
               <p className="consultation-copy">
-                Looking to build a website, mobile app, or custom software? Tell
-                us about your business goals, and let&apos;s discuss the right
-                digital solution to help you grow.
+                You do not need a technical brief. Tell us about your business,
+                your customers and what is not working today, and we will help
+                you work out the right website.
               </p>
               <span className="consultation-note">
                 No obligation. Just a conversation about your ideas.
               </span>
             </div>
             <a className="button button-white" href="#contact">
-              Get Your Free Consultation <ArrowIcon />
+              Get a Free Consultation <ArrowIcon />
             </a>
-          </div>
-        </section>
-
-        <section className="faq-section">
-          <div className="content-width faq-content">
-            <div className="section-heading">
-              <p className="section-kicker">FREQUENTLY ASKED QUESTIONS</p>
-              <h2>Everything You Need to Know About Our Digital Services.</h2>
-              <p className="faq-intro">
-                Find answers to common questions about our website development,
-                app development, custom software solutions, digital marketing,
-                project process, and ongoing support.
-              </p>
-            </div>
-            <div className="faq-list">
-              {faqs.map((faq, index) => (
-                <details key={faq.question} open={index === 0}>
-                  <summary>
-                    <span className="faq-question">{faq.question}</span>
-                    <span className="faq-toggle" aria-hidden="true">+</span>
-                  </summary>
-                  <p>{faq.answer}</p>
-                </details>
-              ))}
-            </div>
           </div>
         </section>
 
@@ -670,6 +767,7 @@ export default function Home() {
             <h2>Company</h2>
             <Link href="/about">About Keystone</Link>
             <Link href="/#faq">Frequently asked questions</Link>
+            <Link href="/pricing">Website pricing</Link>
             <Link href="/contact">Contact &amp; consultation</Link>
             <Link href="/blog">Blog</Link>
           </div>

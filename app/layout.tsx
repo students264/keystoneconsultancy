@@ -8,9 +8,9 @@ const geistSans = Geist({
 });
 
 export const metadata: Metadata = {
-  title: "Keystone Consultancy — A Foundation for Growth | IT & Digital Solutions Agency",
+  title: "Website Development Company in Kolkata | Business Websites",
   description:
-    "Keystone Consultancy in Dum Dum, Kolkata combines AI development, web and mobile engineering, UI/UX design, and search-first digital marketing to help businesses grow.",
+    "Keystone Consultancy is a website development company in Kolkata building responsive, SEO-friendly business and ecommerce sites. Free consultation.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

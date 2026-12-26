@@ -150,7 +150,7 @@ export default function TechnologyPage() {
           <Link className="brand" href="/" aria-label="Keystone Consultancy home">
             <Image
               src="/keystone-logo.jpeg"
-              alt="Keystone Consultancy"
+              alt="Keystone Consultancy logo"
               width={1024}
               height={768}
               className="brand-logo"

@@ -65,7 +65,7 @@ export default function BlogPage() {
       <header className="site-header">
         <div className="header-inner">
           <Link className="brand" href="/" aria-label="Keystone Consultancy home">
-            <Image src="/keystone-logo.jpeg" alt="Keystone Consultancy" width={1024} height={768} className="brand-logo" />
+            <Image src="/keystone-logo.jpeg" alt="Keystone Consultancy logo" width={1024} height={768} className="brand-logo" />
           </Link>
           <nav className="desktop-nav" aria-label="Primary navigation">
             <Link href="/">Home</Link>
@@ -106,10 +106,10 @@ export default function BlogPage() {
             <article className="blog-featured-card">
               <div className="blog-featured-copy">
                 <p className="blog-post-category">Featured · Web Development</p>
-                <h2>A practical guide to planning a business website.</h2>
-                <p>Before choosing screens or technologies, clarify your audience, priorities, content, and the outcomes the website needs to deliver.</p>
+                <h2>SEO-Friendly Website Development: a practical guide.</h2>
+                <p>Learn how clear site structure, useful content, accessibility and performance can give a business website a stronger foundation for search.</p>
                 <div className="blog-post-meta"><span>Dec 18, 2026</span><span>8 min read</span></div>
-                <Link href="#" className="blog-read-link">Read article <ArrowIcon /></Link>
+                <Link href="#seo-friendly-website-development" className="blog-read-link">Read article <ArrowIcon /></Link>
               </div>
               <div className="blog-featured-art" aria-hidden="true">
                 <span>01</span>
@@ -121,6 +121,24 @@ export default function BlogPage() {
               </div>
             </article>
           </div>
+        </section>
+
+        <section className="blog-listing-section section-band" id="seo-friendly-website-development">
+          <article className="content-width">
+            <p className="section-kicker">WEB DEVELOPMENT GUIDE</p>
+            <h2>SEO-Friendly Website Development</h2>
+            <p>
+              SEO-friendly website development starts with useful, original
+              content, clear page headings, descriptive links and a structure
+              visitors can navigate. Responsive layouts and fast-loading pages
+              also help people use the site across devices.
+            </p>
+            <p>
+              These practices provide a sound technical and content foundation;
+              they do not guarantee search rankings. Results also depend on
+              competition, the quality of the information and ongoing work.
+            </p>
+          </article>
         </section>
 
         <section className="blog-listing-section section-band">

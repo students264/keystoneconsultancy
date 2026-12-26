@@ -60,7 +60,7 @@ export default function AboutPage() {
           <Link className="brand" href="/" aria-label="Keystone Consultancy home">
             <Image
               src="/keystone-logo.jpeg"
-              alt="Keystone Consultancy"
+              alt="Keystone Consultancy logo"
               width={1024}
               height={768}
               className="brand-logo"
@@ -157,7 +157,11 @@ export default function AboutPage() {
           <div className="content-width">
             <div className="section-heading">
               <p className="section-kicker">Our core values</p>
-              <h2>Building technology with purpose and integrity.</h2>
+              <h2>Why choose our professional web designers in Kolkata?</h2>
+              <p>
+                We focus on SEO-friendly website development, clear page
+                structure, helpful content and a good experience across devices.
+              </p>
             </div>
             <div className="values-grid">
               {values.map((value) => (

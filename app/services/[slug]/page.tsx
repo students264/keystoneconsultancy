@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -7,13 +8,15 @@ const services = {
     mark: "WEB",
     title: "Website Development & Maintenance",
     shortTitle: "Website Development",
-    intro: "We build clear, fast, and secure websites that establish credibility, support your team, and convert visitors into customers.",
-    overview: "From a focused business website to a complex commerce or booking platform, every build starts with your audience and ends with a dependable digital foundation.",
+    intro: "We build clear, fast, and secure websites around your business, your customers, and the actions they need to take.",
+    overview: "From focused business sites to custom platforms and ecommerce stores, every build starts with a practical understanding of your audience and goals.",
     solutions: [
-      ["Business websites", "Professional websites that communicate your offer and help visitors take the next step."],
-      ["E-commerce", "Scalable online stores with intuitive product discovery and a reliable checkout journey."],
-      ["CRM and ERP", "Central systems that organize customers, operations, inventory, and business reporting."],
-      ["Ongoing maintenance", "Updates, security checks, monitoring, performance work, and continuous improvements."],
+      ["Business Website Development Service", "Business website development gives your company, services and contact details one reliable place. It typically includes a homepage, about page, service pages and an enquiry form. It suits businesses that want customers to find and contact them online.", "/business-websitedevelopment"],
+      ["Custom Website Development Service", "Custom website development builds features around your own workflow, such as booking requests, enquiry management, user accounts or integrations. It suits businesses whose needs a ready-made theme cannot meet.", "/custom-websitedevelopment"],
+      ["WordPress Website Development", "WordPress website development gives you a site you can update yourself. You can edit text, add images and publish blog posts without writing code. It suits content-led sites and owners who want day-to-day control."],
+      ["Ecommerce Website Development Service", "An ecommerce website lets customers browse products, add them to a cart and order online. We plan product categories, checkout, payment gateway integration and order management around your catalogue.", "/ecommerce-websitedevelopment"],
+      ["Responsive Website Design Service", "Responsive website design makes your pages adjust to phones, tablets and computers. Text stays readable, buttons stay easy to tap and visitors do not need to zoom.", "/responsive-websitedesign"],
+      ["Website Redesign and Maintenance", "Website redesign improves an outdated or ineffective site through clearer content, stronger usability and modern design. Ongoing maintenance keeps the website secure, updated and working reliably."],
     ],
     outcomes: ["Clearer customer journeys", "Faster, mobile-first experiences", "Reliable technical foundations", "Long-term support"],
   },
@@ -67,6 +70,29 @@ export function generateStaticParams() {
   return (Object.keys(services) as ServiceSlug[]).map((slug) => ({ slug }));
 }
 
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}): Promise<Metadata> {
+  const { slug } = await params;
+  if (!(slug in services)) return {};
+
+  const service = services[slug as ServiceSlug];
+  if (slug === "website-development") {
+    return {
+      title: "Business Website Development in Kolkata | Keystone",
+      description:
+        "Business website development service in Kolkata for clear, responsive company websites, ecommerce stores and custom business needs.",
+    };
+  }
+
+  return {
+    title: `${service.title} | Keystone Consultancy`,
+    description: service.intro,
+  };
+}
+
 function ArrowIcon() {
   return (
     <svg aria-hidden="true" viewBox="0 0 20 20" fill="none" className="arrow-icon">
@@ -98,7 +124,7 @@ export default async function ServiceDetailPage({
     <>
       <header className="site-header">
         <div className="header-inner">
-          <Link className="brand" href="/" aria-label="Keystone Consultancy home"><Image src="/keystone-logo.jpeg" alt="Keystone Consultancy" width={1024} height={768} className="brand-logo" /></Link>
+          <Link className="brand" href="/" aria-label="Keystone Consultancy home"><Image src="/keystone-logo.jpeg" alt="Keystone Consultancy logo" width={1024} height={768} className="brand-logo" /></Link>
           <nav className="desktop-nav" aria-label="Primary navigation">
             {navItems.map((item) => item.label === "Services" ? (
               <div className="nav-dropdown" key={item.label}>
@@ -145,16 +171,34 @@ export default async function ServiceDetailPage({
               <h2>Core capabilities, shaped for your goals.</h2>
             </div>
             <div className="service-solutions-grid">
-              {service.solutions.map(([title, description], index) => (
+              {service.solutions.map(([title, description, href], index) => (
                 <article key={title}>
                   <span>0{index + 1}</span>
                   <h3>{title}</h3>
                   <p>{description}</p>
+                  {href && <Link href={href}>Explore this service <ArrowIcon /></Link>}
                 </article>
               ))}
             </div>
           </div>
         </section>
+
+        {slug === "website-development" && (
+          <section className="faq-section section-band" id="website-service-faq">
+            <div className="content-width faq-content">
+              <div className="section-heading">
+                <p className="section-kicker">WEBSITE DEVELOPMENT FAQ</p>
+                <h2>Questions about ecommerce websites</h2>
+              </div>
+              <div className="faq-list">
+                <details>
+                  <summary><span className="faq-question">Can you build an ecommerce website for my products?</span><span className="faq-toggle" aria-hidden="true">+</span></summary>
+                  <p>Yes. An ecommerce website can include product listings, a shopping cart, checkout and payment integration. We agree the required features before providing a quote.</p>
+                </details>
+              </div>
+            </div>
+          </section>
+        )}
 
         <section className="service-outcomes section-band">
           <div className="content-width service-outcomes-grid">
