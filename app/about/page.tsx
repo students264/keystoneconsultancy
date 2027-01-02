@@ -18,6 +18,59 @@ function ArrowIcon() {
   );
 }
 
+function ExpectationIcon({ type }: { type: string }) {
+  const iconProps = {
+    "aria-hidden": true,
+    viewBox: "0 0 24 24",
+    fill: "none",
+  };
+
+  if (type === "scope") {
+    return (
+      <svg {...iconProps}>
+        <circle cx="10.5" cy="10.5" r="5.5" stroke="currentColor" strokeWidth="1.8" />
+        <path d="m14.5 14.5 4 4" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
+        <path d="M8 10.5h5M10.5 8v5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
+      </svg>
+    );
+  }
+
+  if (type === "language") {
+    return (
+      <svg {...iconProps}>
+        <path d="M4 5.5h16v10H9l-4.5 3v-3H4v-10Z" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round" />
+        <path d="M8 9h8M8 12h5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
+      </svg>
+    );
+  }
+
+  if (type === "feedback") {
+    return (
+      <svg {...iconProps}>
+        <path d="m5 18 1-4 9.5-9.5 3 3L9 17l-4 1Z" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round" />
+        <path d="m13.5 6.5 3 3M5.8 14.2l3 3" stroke="currentColor" strokeWidth="1.5" />
+      </svg>
+    );
+  }
+
+  if (type === "mobile") {
+    return (
+      <svg {...iconProps}>
+        <rect x="7" y="3" width="10" height="18" rx="2" stroke="currentColor" strokeWidth="1.7" />
+        <path d="M11 18h2" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" />
+      </svg>
+    );
+  }
+
+  return (
+    <svg {...iconProps}>
+      <path d="M8 11.5c1.2-3.8 3.2-5.5 4-5.5 1 0 3 1.7 4 5.5" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" />
+      <path d="M8 11.5 5.5 14l3 3.5 3.5-3 3.5 3 3-3.5-2.5-2.5" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M9.5 17.5h5" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" />
+    </svg>
+  );
+}
+
 export default function AboutPage() {
   const [menuOpen, setMenuOpen] = useState(false);
 
@@ -32,24 +85,34 @@ export default function AboutPage() {
 
   const values = [
     {
-      title: "Technical excellence",
-      description:
-        "We build clean, scalable, secure, and maintainable software using modern technologies and best practices.",
+      title: "Clear scope",
+      description: "You know what is included before work starts.",
+      icon: "scope",
+      tone: "blue",
     },
     {
-      title: "Transparency",
-      description:
-        "We believe in honest communication, clear processes, and delivering solutions without hidden limitations.",
+      title: "Plain language",
+      description: "We explain choices without unnecessary jargon.",
+      icon: "language",
+      tone: "green",
     },
     {
-      title: "User-focused design",
-      description:
-        "We prioritize accessibility, responsive design, and seamless user experiences across all devices.",
+      title: "Your feedback",
+      description: "You review the design before development.",
+      icon: "feedback",
+      tone: "purple",
     },
     {
-      title: "Sustainable innovation",
-      description:
-        "We focus on SEO, performance optimization, AI-powered solutions, and long-term digital growth.",
+      title: "Mobile-first thinking",
+      description: "Pages are planned for phone users too.",
+      icon: "mobile",
+      tone: "orange",
+    },
+    {
+      title: "Honest advice",
+      description: "We do not promise Google rankings.",
+      icon: "honesty",
+      tone: "cyan",
     },
   ];
 
@@ -123,31 +186,32 @@ export default function AboutPage() {
       <main>
         <section className="about-hero" id="company-intro">
           <div className="content-width about-hero-inner about-company-hero-inner">
-            <h1>A foundation for growth.</h1>
+            <h1 className="about-page-title">About Keystone Consultancy</h1>
             <p className="about-hero-description">
-              We combine software development, AI, and SEO strategies to build
-              secure, scalable digital solutions that drive business growth.
+              Keystone Consultancy designs and develops websites for businesses
+              in Kolkata that want to explain their work clearly and make it easy
+              for customers to get in touch.
             </p>
           </div>
         </section>
 
         <section className="mission-section">
           <div className="content-width mission-grid">
-            <article>
-              <p className="section-kicker">Our mission</p>
-              <h2>Building smart digital solutions that drive growth.</h2>
+            <article className="mission-card mission-card-do">
+              <p className="section-kicker">What we do</p>
+              <h2>Websites built around clear business needs.</h2>
               <p className="mission-card-description">
-                To help businesses grow through scalable web development, custom
-                software, AI-powered automation, and effective digital strategies.
+                We build business, custom and ecommerce websites. We also handle
+                responsive design, redesign and maintenance.
               </p>
             </article>
-            <article>
-              <p className="section-kicker">Our vision</p>
-              <h2>Delivering global technology from Kolkata.</h2>
+            <article className="mission-card mission-card-think">
+              <p className="section-kicker">How we think</p>
+              <h2>We start with the right questions.</h2>
               <p className="mission-card-description">
-                To become a trusted technology partner, providing innovative
-                software solutions, modern UI/UX design, and intelligent digital
-                transformation for businesses worldwide.
+                A good website starts with questions, not colours. Who is it
+                for? What do they need to know? What should they do next? We
+                settle these before design begins.
               </p>
             </article>
           </div>
@@ -156,55 +220,96 @@ export default function AboutPage() {
         <section className="values-section">
           <div className="content-width">
             <div className="section-heading">
-              <p className="section-kicker">Our core values</p>
-              <h2>Why choose our professional web designers in Kolkata?</h2>
-              <p>
-                We focus on SEO-friendly website development, clear page
-                structure, helpful content and a good experience across devices.
+              <p className="section-kicker">Our process</p>
+              <h2>What you can expect</h2>
+              <p className="expectations-intro">
+                We follow a simple, transparent process so you can make
+                informed decisions from the first conversation to launch.
               </p>
             </div>
             <div className="values-grid">
               {values.map((value) => (
-                <article className="value-card" key={value.title}>
-                  <h3>{value.title}</h3>
-                  <p>{value.description}</p>
+                <article className={`value-card value-card-${value.tone}`} key={value.title}>
+                  <div className="value-card-top">
+                    <span className="value-icon">
+                      <ExpectationIcon type={value.icon} />
+                    </span>
+                    <ArrowIcon />
+                  </div>
+                  <div className="value-card-copy">
+                    <h3>{value.title}</h3>
+                    <p>{value.description}</p>
+                  </div>
                 </article>
               ))}
             </div>
           </div>
         </section>
 
-        <section className="leadership-section">
-          <div className="content-width leadership-grid">
-            <article className="founder-card">
-              <p className="section-kicker">Our commitment</p>
-              <h2>Building technology that delivers real value.</h2>
+        <section className="audience-section">
+          <div className="content-width">
+            <div className="section-heading audience-heading">
+              <p className="section-kicker">Who we work for</p>
+              <h2>Built for your stage of growth.</h2>
               <p>
-                We combine strategy, design, software development, and AI to
-                create reliable, scalable digital solutions that solve business
-                challenges and drive long-term growth.
+                Our services are designed for startups, small and local
+                businesses, professionals and growing enterprises.
               </p>
-            </article>
-
-            <article className="approach-card">
-              <p className="section-kicker">Our approach &amp; capabilities</p>
-              <h2>From strategy to scalable digital solutions.</h2>
-              <p className="approach-lead">
-                We combine design, software development, AI, and SEO to deliver
-                integrated, high-performance digital solutions that drive
-                business growth.
-              </p>
-              <div className="capability-grid">
-                <div>
-                  <h3>Core services</h3>
-                  <p>Web and mobile development, digital marketing, UI/UX design, e-commerce, recruitment, and business solutions.</p>
+              <Link className="audience-main-link" href="/contact">
+                Let&apos;s grow together <ArrowIcon />
+              </Link>
+            </div>
+            <div className="audience-grid">
+              <article className="audience-card">
+                <div className="audience-card-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M4 9h16l-1.5-4h-13L4 9Zm2 0v9m12-9v9M3 18h18" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" />
+                    <path d="M9 18v-5h6v5" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round" />
+                  </svg>
                 </div>
-                <div>
-                  <h3>Modern technology</h3>
-                  <p>We use TypeScript, Next.js, Python, and modern frameworks to build secure, scalable, and maintainable digital solutions.</p>
+                <div className="audience-card-copy">
+                  <p className="audience-label">B2B · For businesses</p>
+                  <h3>Technology that helps your business scale.</h3>
+                  <p>
+                    From custom software and web platforms to AI automation and
+                    SEO, we help organizations build reliable digital foundations
+                    for growth.
+                  </p>
+                  <Link className="audience-card-link" href="/services">
+                    Explore business solutions <ArrowIcon />
+                  </Link>
                 </div>
+              </article>
+              <article className="audience-card">
+                <div className="audience-card-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <circle cx="9" cy="8" r="3" stroke="currentColor" strokeWidth="1.7" />
+                    <circle cx="17" cy="10" r="2.5" stroke="currentColor" strokeWidth="1.7" />
+                    <path d="M3.5 19c.5-3.3 2.4-5 5.5-5s5 1.7 5.5 5M14.5 14.5c.7-.6 1.5-.9 2.5-.9 2.2 0 3.5 1.3 3.5 3.4" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" />
+                  </svg>
+                </div>
+                <div className="audience-card-copy">
+                  <p className="audience-label">B2C · For individuals</p>
+                  <h3>Bring your idea to life online.</h3>
+                  <p>
+                    Launch a polished website, portfolio, or online store designed
+                    to present your work, reach customers, and support your next
+                    step.
+                  </p>
+                  <Link className="audience-card-link" href="/contact">
+                    Start your project <ArrowIcon />
+                  </Link>
+                </div>
+              </article>
+            </div>
+            <div className="audience-benefits" aria-label="Why choose Keystone Consultancy">
+              <p className="audience-benefits-title">Why choose <span>Keystone Consultancy?</span></p>
+              <div>
+                <span>Clear process</span>
+                <span>Reliable delivery</span>
+                <span>Practical support</span>
               </div>
-            </article>
+            </div>
           </div>
         </section>
 
@@ -212,44 +317,15 @@ export default function AboutPage() {
           <div className="content-width about-cta-inner">
             <div>
               <p className="section-kicker">Start a conversation</p>
-              <h2>Let&apos;s build something impactful together.</h2>
+              <h2>Have a website in mind?</h2>
               <p>
                 Connect with our Kolkata-based team to discuss your business goals,
                 software development needs, and digital transformation projects.
               </p>
             </div>
             <Link className="button button-light" href="/contact">
-              Start your project <ArrowIcon />
+              Get a Free Consultation <ArrowIcon />
             </Link>
-          </div>
-        </section>
-
-        <section className="audience-section">
-          <div className="content-width">
-            <div className="section-heading audience-heading">
-              <p className="section-kicker">Who we work with</p>
-              <h2>Digital solutions for businesses and individuals.</h2>
-            </div>
-            <div className="audience-grid">
-              <article className="audience-card">
-                <p className="audience-label">B2B · For businesses</p>
-                <h3>Technology that helps your business scale.</h3>
-                <p>
-                  From custom software and web platforms to AI automation and
-                  SEO, we help organizations build reliable digital foundations
-                  for growth.
-                </p>
-              </article>
-              <article className="audience-card">
-                <p className="audience-label">B2C · For individuals</p>
-                <h3>Bring your idea to life online.</h3>
-                <p>
-                  Launch a polished website, portfolio, or online store designed
-                  to present your work, reach customers, and support your next
-                  step.
-                </p>
-              </article>
-            </div>
           </div>
         </section>
       </main>

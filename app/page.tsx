@@ -597,21 +597,23 @@ export default function Home() {
           <div className="content-width">
             <article className="choosing-panel">
               <div className="choosing-panel-heading">
-                <p className="section-kicker">MAKE AN INFORMED CHOICE</p>
-                <h2>Choosing a website development company in Kolkata</h2>
+                <p className="section-kicker">CHOOSING THE RIGHT PARTNER</p>
+                <h2>How to Choose a Website Development Company in Kolkata</h2>
               </div>
               <div className="choosing-copy">
-              <p>
-                If you are comparing professional web designers in Kolkata, ask
-                what is included, who can edit the site and what happens after
-                launch. Clear scope and practical support matter as much as the
-                initial design.
-              </p>
-              <p>
-                SEO-friendly website development gives your site a sound base
-                for search, but it cannot guarantee rankings. Results also
-                depend on content, competition and ongoing work.
-              </p>
+                <p>
+                  Choosing a website development company in Kolkata involves more
+                  than comparing designs. Review each proposal&apos;s scope, confirm
+                  who can update the site, and ask what support is included after
+                  launch. Clear expectations help you compare options and choose
+                  a partner aligned with your business goals.
+                </p>
+                <p>
+                  SEO-friendly website development provides a strong technical
+                  and content foundation for search visibility, but no provider
+                  can guarantee rankings. Results also depend on content quality,
+                  competition in your market and ongoing optimization.
+                </p>
               </div>
             </article>
           </div>

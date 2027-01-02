@@ -4,17 +4,16 @@ import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
 
-const consultationFaqs = [
-  {
-    question: "Is the initial project consultation free?",
-    answer:
-      "Yes. Our initial discovery call is complimentary and focused on understanding your goals, technical constraints, and the most practical path forward.",
-  },
-  {
-    question: "Can we combine multiple services such as Web Development and SEO/AEO/GEO?",
-    answer:
-      "Yes. We can combine website development with SEO, AEO, GEO, digital marketing, and related services to create an integrated strategy for your business.",
-  },
+const serviceOptions = [
+  "Website Development",
+  "App Development",
+  "Custom Software",
+  "Digital Marketing",
+  "Business Website",
+  "Custom Website",
+  "Ecommerce",
+  "Redesign",
+  "Maintenance",
 ];
 
 function ArrowIcon() {
@@ -117,11 +116,10 @@ export default function ContactPage() {
       <main>
         <section className="about-hero">
           <div className="content-width about-hero-inner contact-hero-inner">
-            <h1 className="contact-hero-title">Let&apos;s build your next digital solution.</h1>
+            <h1 className="contact-hero-title">Contact Keystone Consultancy</h1>
             <p className="about-hero-description">
-              Have a project in mind? Contact our Kolkata-based team for expert web
-              development, custom software, AI solutions, and digital transformation
-              services. Let&apos;s turn your ideas into scalable business solutions.
+              Tell us about your business and what your website needs to do. You
+              do not need a technical brief.
             </p>
           </div>
         </section>
@@ -129,36 +127,38 @@ export default function ContactPage() {
         <section className="contact-section section-band" id="contact">
           <div className="content-width contact-layout">
             <div className="contact-intro">
-              <span className="section-kicker">LET&apos;S WORK TOGETHER</span>
-              <h3>Start Your Digital Project With Us.</h3>
+              <span className="section-kicker">REACH US DIRECTLY</span>
+              <h3>Talk About Your Website.</h3>
               <p className="contact-copy">
-                Have an idea or business goal in mind? Tell us what you&apos;re
-                looking to build. We&apos;ll understand your requirements, discuss
-                the possibilities, and help you find the right solution within
-                your budget.
+                Tell us about your business and what your website needs to do.
               </p>
               <div className="contact-details">
-                <div className="contact-detail-item">
-                  <span className="contact-detail-icon" aria-hidden="true">@</span>
-                  <div>
-                    <span className="contact-detail-label">Email</span>
-                    <a href="mailto:hello@keystoneconsultancy.com">
-                      hello@keystoneconsultancy.com
-                    </a>
-                  </div>
-                </div>
                 <div className="contact-detail-item">
                   <span className="contact-detail-icon" aria-hidden="true">☎</span>
                   <div>
                     <span className="contact-detail-label">Phone</span>
-                    <a href="tel:9875651645">9875651645</a>
+                    <a href="tel:+919875651645" className="contact-detail-value">+91 9875651645</a>
+                  </div>
+                </div>
+                <div className="contact-detail-item">
+                  <span className="contact-detail-icon" aria-hidden="true">W</span>
+                  <div>
+                    <span className="contact-detail-label">WhatsApp</span>
+                    <a href="https://wa.me/919875651645" target="_blank" rel="noopener noreferrer" className="contact-detail-value">+91 9875651645</a>
+                  </div>
+                </div>
+                <div className="contact-detail-item">
+                  <span className="contact-detail-icon" aria-hidden="true">@</span>
+                  <div>
+                    <span className="contact-detail-label">Email</span>
+                    <a href="mailto:daskumarjit2004@gmail.com" className="contact-detail-value">daskumarjit2004@gmail.com</a>
                   </div>
                 </div>
                 <div className="contact-detail-item">
                   <span className="contact-detail-icon" aria-hidden="true">⌖</span>
                   <div>
-                    <span className="contact-detail-label">Location</span>
-                    <span className="contact-detail-value">Dum Dum, Kolkata</span>
+                    <span className="contact-detail-label">Service location</span>
+                    <span className="contact-detail-value">Kolkata, West Bengal</span>
                   </div>
                 </div>
               </div>
@@ -173,8 +173,8 @@ export default function ContactPage() {
                   </svg>
                 </div>
                 <div>
-                  <h3>Start a <span>Project</span> Enquiry</h3>
-                  <p>Tell us about your idea, challenge, or business goal. Our team will help you explore the right digital solution.</p>
+                  <h3>Request a <span>Free</span> Consultation</h3>
+                  <p>Share a few details about your business and website requirements. We will help you choose the right next step.</p>
                 </div>
               </div>
               <div className="form-grid">
@@ -190,26 +190,31 @@ export default function ContactPage() {
                     <rect x="3" y="5" width="18" height="14" rx="2" fill="currentColor"/>
                     <path d="m5 7 7 6 7-6" stroke="#fff" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
                   </svg>
-                  <input name="email" type="email" autoComplete="email" placeholder="Your Email *" required />
+                  <input name="email" type="email" autoComplete="email" placeholder="Email Address" />
                 </label>
                 <label className="form-field">
                   <svg aria-hidden="true" viewBox="0 0 24 24" fill="none">
                     <path d="M7.2 3.5 10 7l-2 2.5c1.4 3 3.5 5.1 6.5 6.5l2.5-2 3.5 2.8-.8 3.1c-.3 1.1-1.3 1.8-2.4 1.6C10 20.2 3.8 14 2.5 6.7c-.2-1.1.5-2.1 1.6-2.4l3.1-.8Z" fill="currentColor"/>
                   </svg>
-                  <input name="phone" type="tel" autoComplete="tel" placeholder="Phone Number" />
+                  <input name="phone" type="tel" autoComplete="tel" placeholder="Phone Number *" required />
                 </label>
                 <label className="form-field">
                   <svg aria-hidden="true" viewBox="0 0 24 24" fill="none">
                     <rect x="3" y="7" width="18" height="13" rx="2" fill="currentColor"/>
                     <path d="M9 7V5h6v2M3 12h18" stroke="#fff" strokeWidth="1.5"/>
                   </svg>
-                  <select name="projectType" defaultValue="">
-                    <option value="" disabled>Project Type</option>
-                    <option>Website Development</option>
-                    <option>App Development</option>
-                    <option>Custom Software</option>
-                    <option>Digital Marketing</option>
-                    <option>AI Solution</option>
+                  <input name="businessName" type="text" autoComplete="organization" placeholder="Business Name" />
+                </label>
+                <label className="form-field">
+                  <svg aria-hidden="true" viewBox="0 0 24 24" fill="none">
+                    <rect x="3" y="4" width="18" height="16" rx="2" fill="currentColor"/>
+                    <path d="M7 8h10M7 12h10M7 16h6" stroke="#fff" strokeWidth="1.5" strokeLinecap="round"/>
+                  </svg>
+                  <select name="serviceNeeded" defaultValue="">
+                    <option value="" disabled>Service Needed</option>
+                    {serviceOptions.map((service) => (
+                      <option value={service} key={service}>{service}</option>
+                    ))}
                   </select>
                 </label>
                 <label className="form-field form-field-message">
@@ -217,7 +222,7 @@ export default function ContactPage() {
                     <rect x="3" y="4" width="18" height="16" rx="3" fill="currentColor"/>
                     <path d="M7 9h10M7 13h7M7 17h4" stroke="#fff" strokeWidth="1.5" strokeLinecap="round"/>
                   </svg>
-                  <textarea name="message" rows={3} placeholder="Your Message *" required />
+                  <textarea name="message" rows={3} placeholder="Tell us about your requirement" />
                 </label>
               </div>
               <button type="button" className="button enquiry-submit">
@@ -236,25 +241,6 @@ export default function ContactPage() {
           </div>
         </section>
 
-        <section className="faq-section section-band" id="faq">
-          <div className="content-width faq-content">
-            <div className="section-heading">
-              <p className="section-kicker">CONSULTATION FAQ</p>
-              <h2>Before You Reach Out</h2>
-            </div>
-            <div className="faq-list">
-              {consultationFaqs.map((faq, index) => (
-                <details key={faq.question} open={index === 0}>
-                  <summary>
-                    <span className="faq-question">{faq.question}</span>
-                    <span className="faq-toggle" aria-hidden="true">+</span>
-                  </summary>
-                  <p>{faq.answer}</p>
-                </details>
-              ))}
-            </div>
-          </div>
-        </section>
       </main>
 
       <footer className="site-footer">
@@ -279,7 +265,6 @@ export default function ContactPage() {
           <div className="footer-column">
             <h2>Company</h2>
             <Link href="/about">About Keystone</Link>
-            <Link href="/#faq">Frequently asked questions</Link>
             <Link href="/contact">Contact &amp; consultation</Link>
             <Link href="/blog">Blog</Link>
           </div>

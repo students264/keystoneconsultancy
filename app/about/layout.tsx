@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Professional Web Designers in Kolkata | About Keystone",
+  title: "About Keystone Consultancy | Website Developers in Kolkata",
   description:
-    "Meet Keystone Consultancy, a Kolkata-based technology partner for web and mobile development, custom software, AI, UI/UX design, and SEO.",
+    "Learn how Keystone Consultancy plans, designs and builds clear, mobile-friendly websites for startups, local businesses and growing companies in Kolkata.",
 };
 
 export default function AboutLayout({
